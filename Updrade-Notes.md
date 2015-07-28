@@ -8,7 +8,7 @@ And then migrate your tables:
 
 - `rake db:migrate`
 
-Be default new entries will have the current date applied upon saving, or a custom date can be specified.
+By default new entries will have the current date applied upon saving, or a custom date can be specified.
 
 To support future reporting and features, it's suggested that the date field for old entries be copied over from the created_at field. The following code should do that:
 
